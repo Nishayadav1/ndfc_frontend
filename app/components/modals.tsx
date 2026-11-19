@@ -146,7 +146,7 @@ function LoanModal() {
   const [fullName, setFullName] = useState("");
   const [age, setAge] = useState(24);
   const [mobile, setMobile] = useState("9831031447");
-  const [email, setEmail] = useState("applicant@ndfc.com");
+  const [email, setEmail] = useState("applicant@ndfc.in");
   const [qualification, setQualification] = useState(loanSlab.label);
   const [amount, setAmount] = useState(loanSlab.min);
   const [guarantor, setGuarantor] = useState("Subimal Roy (WBSEDCL Employee)");

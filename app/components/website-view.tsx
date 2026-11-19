@@ -190,9 +190,9 @@ function SlabCard({ slab }: { slab: LoanSlab }) {
         <h3 className="mb-2 text-lg font-bold text-ndfcBlue">
           {slab.label === "Graduation/Master/Diploma"
             ? t(
-                "Graduation / Master / Diploma",
-                "গ্র্যাজুয়েট / মাস্টার্স / ডিপ্লোমা",
-              )
+              "Graduation / Master / Diploma",
+              "গ্র্যাজুয়েট / মাস্টার্স / ডিপ্লোমা",
+            )
             : slab.label === "Class 8 Pass"
               ? t("Class 8 Pass", "অষ্টম শ্রেণী পাশ")
               : slab.label === "Class 10 Pass"
@@ -559,7 +559,7 @@ function Footer() {
             )}
           </p>
           <p className="text-xs font-semibold text-amber-400">
-            Website: ndfc.com | Email: info@ndfc.com
+            Website: ndfc.in | Email: info@ndfc.in
           </p>
         </div>
         <div>
@@ -632,7 +632,7 @@ function Footer() {
             <i className="fa-solid fa-phone mr-1 text-amber-400" /> +91 9831031447
           </p>
           <p className="text-xs">
-            <i className="fa-solid fa-envelope mr-1 text-amber-400" /> info@ndfc.com
+            <i className="fa-solid fa-envelope mr-1 text-amber-400" /> info@ndfc.in
           </p>
           <div className="mt-4 flex gap-3 text-lg">
             <a href="#" aria-label="Facebook" className="hover:text-amber-400">

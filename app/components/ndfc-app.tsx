@@ -37,10 +37,10 @@ function TopBar() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 sm:flex-row">
         <div className="flex flex-wrap items-center gap-4">
           <span>
-            <i className="fa-solid fa-globe mr-1 text-amber-400" /> ndfc.com
+            <i className="fa-solid fa-globe mr-1 text-amber-400" /> ndfc.in
           </span>
           <span>
-            <i className="fa-solid fa-envelope mr-1 text-amber-400" /> info@ndfc.com
+            <i className="fa-solid fa-envelope mr-1 text-amber-400" /> info@ndfc.in
           </span>
           <span>
             <i className="fa-solid fa-phone mr-1 text-amber-400" /> +91 9831031447
